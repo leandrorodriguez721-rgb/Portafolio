@@ -1,0 +1,21 @@
+{
+  "name": "ejercicio1",
+  "version": "1.0.0",
+  "description": "Aprendiendo node js con javascript",
+  "homepage": "https://github.com/leandrorodriguez721-rgb/Portafolio#readme",
+  "bugs": {
+    "url": "https://github.com/leandrorodriguez721-rgb/Portafolio/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leandrorodriguez721-rgb/Portafolio.git"
+  },
+  "license": "ISC",
+  "author": "Leandro Tibaquira",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
