@@ -3,7 +3,11 @@ const http = require("http");
 
 // Creamos el servidor
 const servidor = http.createServer(function (request, response){
-    response.end("Hola mundo")
+    if(servidor === "/health"){
+        console.log("Ok")
+    } else {
+        console.log("Fallo")
+    }
 });
 
 // Iniciamos el servidor en el puerto 3000
