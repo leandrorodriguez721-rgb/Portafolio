@@ -1,17 +1,22 @@
-// Importamos el módulo HTTP de Node.js
-const http = require("http");
+    // Importamos el módulo HTTP de Node.js
+    const http = require("http");
 
-// Creamos el servidor
-const servidor = http.createServer(function (request, response){
-    if(servidor === "/health"){
-        console.log("Ok")
-    } else {
-        console.log("Fallo")
+    // Creamos el servidor
+    const servidor = http.createServer(function(request, response){
+        if (request.url === "/health") {
+            response.end("Ok")
+            
+        } else {
+            response.end("Fallo")
+        }
+    });
+
+    //Llamada puerto
+
+    servidor.listen(3000, function(){
+        console.log("Servidor funciono")
     }
-});
 
-// Iniciamos el servidor en el puerto 3000
-servidor.listen(3000, function(){
-    console.log("Servidor funciono")
-});
-    
+)
+
+
